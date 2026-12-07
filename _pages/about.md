@@ -7,18 +7,17 @@ redirect_from:
   - /about.html
 ---
 
-This is Minzhu (Mindy) Zhao, a 2nd-year computer science Ph.D. student from [Grouplens](https://grouplens.org/) lab at the [University of Minnesota](https://twin-cities.umn.edu/home). I am luckily advised by [Prof. Lana Yarosh](https://lanayarosh.com/). 
+{% include base_path %}
+
+This is Minzhu (Mindy) Zhao, a 3rd-year computer science Ph.D. student in the [GroupLens](https://grouplens.org/) lab at the [University of Minnesota](https://twin-cities.umn.edu/home). I am luckily advised by [Prof. Lana Yarosh](https://lanayarosh.com/), and I am a 3M Science & Technology Graduate Fellow. 
 
 Prior to that, I studied MSc in Information Science at the University College London in UK, mentored by Professor [Kaitlyn Regehr](https://profiles.ucl.ac.uk/88177-kaitlyn-regehr). I also undertook research on the intersection of social media and HCI guided by Professor [Zhicong Lu](https://www.cs.toronto.edu/~luzhc/) and Professor [Yaxing Yao](https://yaxingyao.cs.vt.edu/). Previously, I received my BA in Journalism from Hong Kong Baptist University (HKBU) in 2022. During my undergraduate study, I undertook research advised by Professor [Yucheng Jin](https://yucheng.gold/), Professor [Liang Lan](https://imd.hkbu.edu.hk/faculty-member/Dr-LAN-Liang.html), and Professor [Yunya Song](https://imd.hkbu.edu.hk/faculty-member/Prof-Celine-Yunya-SONG.html).
 
-🌟 Research Interests
+🌟 Research Focus
 ---
-<!-- With an interdisciplinary background in Information Science (MSc from [University College London](https://www.ucl.ac.uk/information-studies/research/knowledge-information-and-data-science-kids)), Data and Media Communication (BA from [Hong Kong Baptist University](https://bu-dmc.hkbu.edu.hk/)),  -->
-My research interest lie at the intersection of  **Human-centered Interaction**, and **Health & Well-Being**. Additionally, I am interested in social media and online communities, particularly on online harmful content.
+I study how people understand, trust, and act on AI systems, and how to design these systems to support better decisions, especially in high-stakes settings such as **clinical care** and **emergency response**.
 
-<!-- % computational support for recovery from substance use disorders -->
-
-Please see my CV for more detailed experience.
+See my [Research]({{ base_path }}/research/) page for current projects, or my [CV]({{ base_path }}/files/MinzhuZhao_CV.pdf) for more details.
 
 <!-- a first-year Ph.D. student from [Grouplens](https://grouplens.org/) Research Center at the [University of Minnesota](https://twin-cities.umn.edu/home). 
 

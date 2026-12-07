@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Minzhu Zhao"
 title_separator          : "-"
 name                     : &name "Mindy Minzhu Zhao"
-description              : &description "personal description"
+description              : &description "Minzhu (Mindy) Zhao, Ph.D. student in Computer Science at the University of Minnesota (GroupLens), working on Human-Computer Interaction and Health & Well-Being."
 url                      : https://mindyzhaominzhu.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "mindyzhaominzhu.github.io"
@@ -172,6 +172,12 @@ exclude:
   - package.json
   - tmp
   - vendor
+  # Template sample content (not built; delete these lines if you start using them)
+  - _posts
+  - _publications
+  - _talks
+  - _teaching
+  - _portfolio
 
 keep_files:
   - .git

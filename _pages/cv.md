@@ -9,6 +9,8 @@ redirect_from:
 
 {% include base_path %}
 
+[Download my full CV (PDF)]({{ base_path }}/files/MinzhuZhao_CV.pdf)
+
 Education
 ---
 * Ph.D. in Computer Science, University of Minnesota, 2024-2029 (expected), advised by Professor [Lana Yarosh](https://lanayarosh.github.io/)
