@@ -16,10 +16,9 @@ main:
   # - title: "Blog Posts"
   #   url: /year-archive/
     
-  # CV links straight to the PDF. Upload your CV to files/ with exactly this name
-  # (overwrite it each time you update) and the link stays the same.
+  # CV page (_pages/cv.md) has Education and a link to files/MinzhuZhao_CV.pdf
   - title: "CV"
-    url: /files/MinzhuZhao_CV.pdf
+    url: /cv/
 
 
   # - title: "Portfolio"

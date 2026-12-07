@@ -15,9 +15,9 @@ Prior to that, I studied MSc in Information Science at the University College Lo
 
 🌟 Research Focus
 ---
-I study how people understand, trust, and act on AI systems, and how to design these systems to support better decisions, especially in high-stakes settings such as **clinical care** and **emergency response**.
+I study how people understand, trust, and act on AI systems. I design and evaluate AI and sensing technologies for high-stakes health settings such as **addiction recovery**, **clinical care**, and **emergency response**, using a mix of qualitative methods, experiments, and machine learning.
 
-See my [Research]({{ base_path }}/research/) page for current projects, or my [CV]({{ base_path }}/files/MinzhuZhao_CV.pdf) for more details.
+See my [Research]({{ base_path }}/research/) page for an overview of my work, or my [CV]({{ base_path }}/files/MinzhuZhao_CV.pdf) for more details.
 
 <!-- a first-year Ph.D. student from [Grouplens](https://grouplens.org/) Research Center at the [University of Minnesota](https://twin-cities.umn.edu/home). 
 
@@ -37,6 +37,12 @@ Computational Support for People with Mental Health Problems
 xxxxxxxxx -->
 
 
+
+🎓 Education
+---
+- **Ph.D. in Computer Science**, University of Minnesota, 2024 – present. Advisor: [Lana Yarosh](https://lanayarosh.com/)
+- **M.Sc. in Knowledge, Information and Data Science** (Distinction), University College London, 2022 – 2023. Advisor: [Kaitlyn Regehr](https://profiles.ucl.ac.uk/88177-kaitlyn-regehr)
+- **B.A. in Data and Media Communication** (First Class Honours), Hong Kong Baptist University, 2018 – 2022. Advisor: [Yucheng Jin](https://yucheng.gold/)
 
 News
 ---
