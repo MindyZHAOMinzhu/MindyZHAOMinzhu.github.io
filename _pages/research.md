@@ -7,7 +7,7 @@ author_profile: true
 
 {% include base_path %}
 
-I study how people understand, trust, and act on AI systems, and how to design these systems to support better decisions in high-stakes health settings. My work combines qualitative and participatory methods, experiments, and machine learning.
+I study how people understand, trust, and act on AI systems, and how to design these systems to support better decisions in high-stakes health settings. My work combines qualitative methods, experiments, and machine learning.
 
 ### AI for Addiction Recovery and Clinical Care
 
@@ -21,7 +21,7 @@ Recovery from substance use disorder happens mostly outside the clinic. I explor
 I study how sensing technologies can help communities respond to health emergencies such as overdose, and how these systems should communicate with the people around them.
 
 <!-- TODO: add paper link -->
-- *C.O.R.R.A.: Feasibility of Community Overdose Response Respiratory Alert.* CHI 2025 Workshop on Interactive Health.
+<!-- - *C.O.R.R.A.: Feasibility of Community Overdose Response Respiratory Alert.* CHI 2025 Workshop on Interactive Health. -->
 
 ### Generative AI and Close Relationships
 
