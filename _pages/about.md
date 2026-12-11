@@ -11,7 +11,10 @@ redirect_from:
 
 This is Minzhu (Mindy) Zhao, a 3rd-year computer science Ph.D. student in the [GroupLens](https://grouplens.org/) lab at the [University of Minnesota](https://twin-cities.umn.edu/home). I am luckily advised by [Prof. Lana Yarosh](https://lanayarosh.com/), and I am a 3M Science & Technology Graduate Fellow. 
 
-Prior to that, I studied MSc in Information Science at the University College London in UK, mentored by Professor [Kaitlyn Regehr](https://profiles.ucl.ac.uk/88177-kaitlyn-regehr). I also undertook research on the intersection of social media and HCI guided by Professor [Zhicong Lu](https://www.cs.toronto.edu/~luzhc/) and Professor [Yaxing Yao](https://yaxingyao.cs.vt.edu/). Previously, I received my BA in Journalism from Hong Kong Baptist University (HKBU) in 2022. During my undergraduate study, I undertook research advised by Professor [Yucheng Jin](https://yucheng.gold/), Professor [Liang Lan](https://imd.hkbu.edu.hk/faculty-member/Dr-LAN-Liang.html), and Professor [Yunya Song](https://imd.hkbu.edu.hk/faculty-member/Prof-Celine-Yunya-SONG.html).
+
+Prior to that, I studied MSc in Information Science at the University College London in UK. Previously, I received my BA in Journalism from Hong Kong Baptist University (HKBU) in 2022.
+
+<!-- Prior to that, I studied MSc in Information Science at the University College London in UK, mentored by Professor [Kaitlyn Regehr](https://profiles.ucl.ac.uk/88177-kaitlyn-regehr). I also undertook research on the intersection of social media and HCI guided by Professor [Zhicong Lu](https://www.cs.toronto.edu/~luzhc/) and Professor [Yaxing Yao](https://yaxingyao.cs.vt.edu/). Previously, I received my BA in Journalism from Hong Kong Baptist University (HKBU) in 2022. During my undergraduate study, I undertook research advised by Professor [Yucheng Jin](https://yucheng.gold/), Professor [Liang Lan](https://imd.hkbu.edu.hk/faculty-member/Dr-LAN-Liang.html), and Professor [Yunya Song](https://imd.hkbu.edu.hk/faculty-member/Prof-Celine-Yunya-SONG.html). -->
 
 🌟 Research Focus
 ---
