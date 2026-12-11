@@ -23,9 +23,9 @@ I study how sensing technologies can help communities respond to health emergenc
 <!-- TODO: add paper link -->
 <!-- - *C.O.R.R.A.: Feasibility of Community Overdose Response Respiratory Alert.* CHI 2025 Workshop on Interactive Health. -->
 
-### Generative AI and Close Relationships
+### GenAI and Teens
 
-I study how young people make sense of generative AI in their friendships and family life.
+I study how young people and family make sense of generative AI.
 
 <!-- TODO: add paper link -->
 - *Understanding Teenagers' Views of Generative AI-Mediated Communication in Friendship.* IDC 2026.
